@@ -318,7 +318,7 @@
     "enabled": true
   },
   "premiumFeatures": {
-    "cashierOpeningClosing": false,
+    "cashierOpeningClosing": true,
     "cafeteriaMenu": true,
     "duplicateBookingCheck": false,
     "multipleChildEnrollment": false
