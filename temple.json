@@ -65,7 +65,8 @@
             ]
           },
           { "name": "Services Search", "url": "/servicesnew" },
-          { "name": "Personal Services", "url": "/personalservices" }
+          { "name": "Personal Services", "url": "/personalservices" },
+          { "name": "Gift Shop", "url": "/giftshop" }
         ]
       },
       {
@@ -318,7 +319,7 @@
     "enabled": true
   },
   "premiumFeatures": {
-    "cashierOpeningClosing": true,
+    "cashierOpeningClosing": false,
     "cafeteriaMenu": true,
     "duplicateBookingCheck": false,
     "multipleChildEnrollment": false
